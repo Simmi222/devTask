@@ -1,0 +1,71 @@
+
+.home-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 28px 32px 28px;
+}
+
+/* "Welcome to PopX" */
+.home-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 10px 0;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+
+/* Lorem ipsum subtitle */
+.home-subtitle {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #8C8C8C;
+  margin: 0 0 30px 0;
+  line-height: 1.65;
+  letter-spacing: 0.1px;
+}
+
+/* ── Create Account button (solid purple) ── */
+.btn-create-account {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  background: #6C3AFC;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  margin-bottom: 12px;
+  font-family: 'Roboto', sans-serif;
+  transition: background 0.2s;
+}
+.btn-create-account:hover {
+  background: #5a2ee0;
+}
+
+/* ── Already Registered? Login (light purple) ── */
+.btn-login-main {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  background: #DDD0FF;
+  color: #333333;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  font-family: 'Roboto', sans-serif;
+  transition: background 0.2s;
+}
+.btn-login-main:hover {
+  background: #cebdff;
+}

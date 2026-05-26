@@ -1,0 +1,117 @@
+/* SignUp Page */
+.signup-body {
+  flex: 1;
+  padding: 30px 28px 0 28px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.signup-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 24px 0;
+  line-height: 1.35;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+/* Floating label input */
+.form-group {
+  position: relative;
+}
+
+.form-label {
+  position: absolute;
+  top: -9px;
+  left: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #6c3afc;
+  background: #ffffff;
+  padding: 0 4px;
+  z-index: 1;
+}
+
+.required {
+  color: #e53935;
+  margin-left: 1px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #555555;
+  font-family: inherit;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus { border-color: #6c3afc; }
+.form-input::placeholder { color: #cccccc; }
+
+/* Agency */
+.agency-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agency-label {
+  font-size: 13px;
+  color: #111111;
+  font-weight: 400;
+}
+
+.radio-options {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.radio-option input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #6c3afc;
+  margin: 0;
+}
+
+.radio-option label {
+  font-size: 14px;
+  color: #111111;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.btn-create-account {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  background: #6c3afc;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}

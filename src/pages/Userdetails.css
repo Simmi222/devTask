@@ -1,0 +1,80 @@
+/* Account/Profile Page */
+.profile-body {
+  flex: 1;
+  padding: 28px 26px 0 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+}
+
+.avatar-img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.camera-badge {
+  position: absolute;
+  bottom: 1px;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  background: #6c3afc;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.camera-badge svg {
+  width: 10px;
+  height: 10px;
+  fill: #ffffff;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+/* "Marry Doe" — dark bold matching reference */
+.profile-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0;
+}
+
+/* "Marry@Gmail.Com" — medium gray */
+.profile-email {
+  font-size: 13px;
+  color: #888888;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Lorem ipsum bio text — black */
+.profile-bio {
+  font-size: 12.5px;
+  color: #111111;
+  line-height: 1.75;
+  font-weight: 400;
+}

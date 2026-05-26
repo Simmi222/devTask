@@ -1,0 +1,89 @@
+/* Login Page */
+.login-body {
+  flex: 1;
+  padding: 30px 28px 0 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 8px 0;
+  line-height: 1.35;
+}
+
+.login-subtitle {
+  font-size: 13px;
+  color: #999999;
+  margin: 0 0 28px 0;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Floating label input */
+.form-group {
+  position: relative;
+}
+
+.form-label {
+  position: absolute;
+  top: -9px;
+  left: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #6c3afc;
+  background: #ffffff;
+  padding: 0 4px;
+  z-index: 1;
+}
+
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #555555;
+  font-family: inherit;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus { border-color: #6c3afc; }
+.form-input::placeholder { color: #cccccc; }
+
+.error-message {
+  padding: 9px 12px;
+  background: #fff0f0;
+  color: #cc3333;
+  border-radius: 6px;
+  font-size: 13px;
+  border: 1px solid #ffcccc;
+}
+
+/* Login button — muted purple/gray matching reference */
+.btn-login {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  background: #c2adf0;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  margin-top: 10px;
+}
+
+.btn-login:hover { background: #b09de8; }
